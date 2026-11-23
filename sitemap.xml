@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/reference/core.config.Credentials.html</loc>
-    <lastmod>2026-11-16T09:03:42.340Z</lastmod>
+    <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/index.html</loc>
+    <lastmod>2026-11-23T10:20:29.941Z</lastmod>
   </url>
   <url>
     <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/reference/index.html</loc>
-    <lastmod>2026-11-16T09:03:42.327Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/reference/core.client.KystdataClient.html</loc>
-    <lastmod>2026-11-16T09:03:42.340Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/index.html</loc>
-    <lastmod>2026-11-16T09:03:07.584Z</lastmod>
+    <lastmod>2026-11-23T10:20:55.485Z</lastmod>
   </url>
   <url>
     <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/reference/core.config.Incident.html</loc>
-    <lastmod>2026-11-16T09:03:42.340Z</lastmod>
+    <lastmod>2026-11-23T10:20:55.500Z</lastmod>
   </url>
   <url>
     <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/reference/core.config.DateRange.html</loc>
-    <lastmod>2026-11-16T09:03:42.341Z</lastmod>
+    <lastmod>2026-11-23T10:20:55.501Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/reference/core.client.KystdataClient.html</loc>
+    <lastmod>2026-11-23T10:20:55.499Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai4copsec.github.io/kystdatahuset-apiclient/reference/core.config.Credentials.html</loc>
+    <lastmod>2026-11-23T10:20:55.500Z</lastmod>
   </url>
 </urlset>
